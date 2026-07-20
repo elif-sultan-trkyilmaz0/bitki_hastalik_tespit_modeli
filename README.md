@@ -1,4 +1,4 @@
-# Bitki Hastalık Tespit Modeli
+# Bitki Hastalık Tespit Projesi
 Bu proje, derin öğrenme ve görüntü işleme teknikleri kullanılarak bitki yapraklarındaki hastalıkların tespit edilmesi amacıyla geliştirilmiştir. Mobil uygulama Flutter ile geliştirilmiş olup, TensorFlow Lite modeli kullanılarak cihaz üzerinde hastalık analizi yapılmaktadır.
 
 ## Proje Özellikleri
